@@ -1,5 +1,11 @@
 # Change Log
 
+## [1.1.0](https://github.com/auth0/aspnetcore-api/tree/1.1.0) (2026-12-21)
+[Full Changelog](https://github.com/auth0/aspnetcore-api/compare/1.0.2...1.1.0)
+
+**Security**
+- chore: Reference `Microsoft.IdentityModel` 8.23.0 explicitly [\#142](https://github.com/auth0/aspnetcore-api/pull/142) ([frederikprijck](https://github.com/frederikprijck))
+
 ## [1.0.2](https://github.com/auth0/aspnetcore-api/tree/1.0.2) (2026-11-19)
 [Full Changelog](https://github.com/auth0/aspnetcore-api/compare/1.0.1...1.0.2)
 
